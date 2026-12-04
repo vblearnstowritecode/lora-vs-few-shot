@@ -33,3 +33,7 @@ I excerpted the longer original answers. The original basil and autumn answers h
 The training loss fell from **4.68 to 0.016** on the same four training examples. That told me the adapter had learned to predict those example replies. The test questions showed what happened when it had to answer on its own.
 
 For this kind of style change, I'd try a prompt first. I'd test answers for correctness as well as length before deciding whether LoRA helped. This was one small model, one adapter run, one prompt, and five test questions.
+
+## Next step
+
+My next step is to investigate the loss of accuracy after LoRA. I'll start with a larger set of unseen factual questions and look at which answers go from right to wrong.
