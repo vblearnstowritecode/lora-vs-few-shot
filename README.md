@@ -24,4 +24,4 @@ Based on the **Get to the point** exercise from the [Hugging Face LoRA Guide](ht
 
 Want to replicate this experiment with exact hyperparameters, prompt examples, and evaluation settings?
 
-👉 Read **[AGENT_REPLICATE.md](./AGENT_REPLICATE.md)**
+Read **[AGENT_REPLICATE.md](./AGENT_REPLICATE.md)**
